@@ -7,9 +7,11 @@ This folder is ready to upload to GitHub Pages.
 - `index.html` is the GitHub Pages entry page.
 - `Portfollio.html` is the original editable page.
 - `Portfollio.css` controls the black and blue moving-gradient style.
-- `Portfollio.js` controls scroll progress, card tilt, and the subtle mouse background movement.
-- `downloads/Dvd.py` is the only explicit downloadable file.
-- `projects/Icecream2.rbxl` is the Roblox falling tiles place file linked from the portfolio.
+- `Portfollio.js` controls scroll progress, card tilt, the subtle mouse background movement, and embedded fallback downloads.
+- `downloads/dvd.py` is the only explicit Python downloadable file.
+- `projects/icecream2.rbxl` is the Roblox falling tiles place file linked from the portfolio.
+
+Upload the `downloads` and `projects` folders too. GitHub Pages is case-sensitive, so the page links use lowercase file paths.
 
 ## Upload To GitHub
 
